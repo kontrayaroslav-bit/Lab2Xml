@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<schedule>
+	<lesson id="1" subject="Іноземна мова" type="Практика" day="Понеділок" pair="1" hours="24" teacher="Дороніна, Красовська, Степанченко, Лисенко, Гришко">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="2" subject="Іноземна мова" type="Практика" day="Понеділок" pair="2" hours="28" teacher="Дороніна, Красовська, Степанченко, Лисенко, Гришко">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="3" subject="Програмування мовою С++. Додаткові розділи" type="Лабораторна" day="Понеділок" pair="3" hours="14" teacher="ас. Самойлов">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="4" subject="ОНС" day="Понеділок" pair="4" hours="18">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="5" subject="ОНС" day="Вівторок" pair="1" hours="18">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="6" subject="Математична логіка" type="Практика" day="Вівторок" pair="2" hours="24" teacher="доц. Зубенко В.В.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="7" subject="Програмування мовою С++. Додаткові розділи" type="Лабораторна" day="Вівторок" pair="3" hours="14" teacher="ас. Терейковський О.І.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="8" subject="Дискретна математика. Додаткові розділи" type="Практика" day="Вівторок" pair="3" hours="14" teacher="ас. Самойлов О.В.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="9" subject="Теорія ймовірностей" type="Лекція" day="Середа" pair="1" hours="28" teacher="проф. Розора І.В.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="10" subject="Об'єктно-орієнтоване програмування" type="Лекція" day="Середа" pair="2" hours="28" teacher="доц. Омельчук Л.Л.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="11" subject="Математична логіка" type="Лекція" day="Середа" pair="3" hours="28" teacher="проф. Шкільняк С.С.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="12" subject="Диференціальні рівняння" type="Лекція" day="Четвер" pair="1" hours="28" teacher="ас. Башняков О.М.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="13" subject="Соціально-політичні студії" type="Лекція" day="Четвер" pair="2" hours="20" teacher="доц. Штельманенко Л.Д.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="14" subject="Математична логіка" type="Лекція" day="Четвер" pair="2" hours="6" teacher="проф. Шкільняк С.С.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="15" subject="Програмування мовою С++. Додаткові розділи" type="Лекція" day="Четвер" pair="3" hours="14" teacher="доц. Карнаух Т.О.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="16" subject="Дискретна математика. Додаткові розділи" type="Лекція" day="Четвер" pair="3" hours="14" teacher="доц. Карнаух Т.О.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="17" subject="ОНС" day="Четвер" pair="4" hours="8" dates="по датах">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="18" subject="Теорія ймовірностей" type="Практика" day="П'ятниця" pair="1" hours="28" teacher="ас. Уразовський А.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="19" subject="Об'єктно-орієнтоване програмування" type="Лабораторна" day="П'ятниця" pair="2" hours="28" teacher="доц. Русіна Н.Г., ас. Галавай О.">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+	<lesson id="20" subject="Диференціальні рівняння" type="Практика" day="П'ятниця" pair="3" hours="28" teacher="ас. Троценко, ас. Волощук">
+		<group>К-26</group>
+		<speciality>інформатика</speciality>
+		<faculty>ФКНК</faculty>
+	</lesson>
+</schedule>

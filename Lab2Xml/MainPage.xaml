@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Lab2Xml.MainPage"
+             Title="Лабораторна робота №2 - Робота з XML (Розклад)">
+
+    <ContentPage.MenuBarItems>
+        <MenuBarItem Text="Файл">
+            <MenuFlyoutItem Text="Відкрити XML..." Clicked="OnOpenClicked" />
+            <MenuFlyoutItem Text="Відкрити приклад (schedule.xml)" Clicked="OnOpenSampleClicked" />
+            <MenuFlyoutItem Text="Вийти" Clicked="OnExitClicked" />
+        </MenuBarItem>
+        <MenuBarItem Text="Дії">
+            <MenuFlyoutItem Text="Шукати" Clicked="OnSearchClicked" />
+            <MenuFlyoutItem Text="Перетворити в HTML" Clicked="OnTransformClicked" />
+            <MenuFlyoutItem Text="Очистити" Clicked="OnClearClicked" />
+        </MenuBarItem>
+        <MenuBarItem Text="Довідка">
+            <MenuFlyoutItem Text="Допомога" Clicked="OnHelpClicked" />
+            <MenuFlyoutItem Text="Про програму" Clicked="OnAboutClicked" />
+        </MenuBarItem>
+    </ContentPage.MenuBarItems>
+
+    <Grid Padding="16" RowSpacing="10" ColumnSpacing="10"
+          RowDefinitions="Auto,Auto,Auto,Auto,Auto,*"
+          ColumnDefinitions="*,*">
+
+        <Label x:Name="FileLabel" Grid.Row="0" Grid.ColumnSpan="2"
+               Text="Файл не вибрано" FontAttributes="Bold" />
+
+        <VerticalStackLayout Grid.Row="1" Grid.Column="0" Spacing="4">
+            <Label Text="Спосіб аналізу" />
+            <Picker x:Name="StrategyPicker" />
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Grid.Row="1" Grid.Column="1" Spacing="4">
+            <Label Text="Ключове слово (шукається в усіх значеннях)" />
+            <Entry x:Name="KeywordEntry" Placeholder="наприклад: лабораторна" />
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Grid.Row="2" Grid.Column="0" Spacing="4">
+            <Label Text="Атрибут" />
+            <Picker x:Name="AttributePicker" Title="Оберіть атрибут"
+                    SelectedIndexChanged="OnAttributeChanged" />
+        </VerticalStackLayout>
+
+        <VerticalStackLayout Grid.Row="2" Grid.Column="1" Spacing="4">
+            <Label Text="Значення атрибута (з файлу)" />
+            <Picker x:Name="ValuePicker" Title="Оберіть значення" />
+        </VerticalStackLayout>
+
+        <HorizontalStackLayout Grid.Row="3" Grid.ColumnSpan="2" Spacing="10">
+            <Button Text="Відкрити XML" Clicked="OnOpenClicked" />
+            <Button Text="Шукати" Clicked="OnSearchClicked" />
+            <Button Text="Перетворити в HTML" Clicked="OnTransformClicked" />
+            <Button Text="Clear" Clicked="OnClearClicked" />
+            <Button Text="Вийти" Clicked="OnExitClicked" />
+        </HorizontalStackLayout>
+
+        <Label x:Name="StatusLabel" Grid.Row="4" Grid.ColumnSpan="2" Text="" />
+
+        <Editor x:Name="OutputEditor" Grid.Row="5" Grid.ColumnSpan="2"
+                IsReadOnly="True" AutoSize="Disabled" MinimumHeightRequest="250" />
+    </Grid>
+</ContentPage>
